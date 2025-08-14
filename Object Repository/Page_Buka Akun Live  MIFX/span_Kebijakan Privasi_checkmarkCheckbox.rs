@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Kebijakan Privasi_checkmarkCheckbox</name>
+   <tag></tag>
+   <elementGuidId>f4ab3776-2267-45ee-8728-beb8bcf862cc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='form-live']/div[18]/div/label/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.checkmarkCheckbox</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>label span >> nth=1</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>61f8e055-9e7c-4e70-a9bd-b02e8f853a87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>checkmarkCheckbox</value>
+      <webElementGuid>6280c9ec-c52a-4368-b75b-cf779e32b32f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;form-live&quot;)/div[18]/div[@class=&quot;material-group-item&quot;]/label[@class=&quot;containerCheckbox&quot;]/span[@class=&quot;checkmarkCheckbox&quot;]</value>
+      <webElementGuid>8fc9174a-d0b6-488f-a5ce-ed9933408d18</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='form-live']/div[18]/div/label/span[2]</value>
+      <webElementGuid>cf66dbe9-9fba-4f24-aaf0-f7cccbe91e63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//label/span[2]</value>
+      <webElementGuid>cda187f2-2fcc-4d07-a7e5-8099eb755d7b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
